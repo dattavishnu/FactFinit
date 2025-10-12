@@ -24,7 +24,6 @@ app.use(express.json());
 
 // Routes
 app.use('/api/verify', verifyRouter);
-
 // Error handling middleware
 app.use(errorHandler);
 

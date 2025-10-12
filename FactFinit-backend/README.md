@@ -32,7 +32,7 @@ FactFinit is a Node.js backend application for fetching, normalizing, and cachin
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/jeevanms003/.git
+   git clone https://github.com/jeevanms003/FactFinit.git
    cd factfinit
    cd factfinit-backend
    ```
@@ -173,5 +173,4 @@ The `factChecker.ts` service includes retry logic with exponential backoff (2s, 
    git push origin feature/your-feature
    ```
 5. Open a pull request.
-
-Ensure code follows the existing style and includes tests where applicable.
+6. Ensure code follows the existing style and includes tests where applicable.
